@@ -1,0 +1,10 @@
+.local/
+decoded/
+ghidra/
+*.bin
+*.eep
+*.eeprom
+__pycache__/
+.build/
+dist/
+.DS_Store
